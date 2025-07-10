@@ -1,3 +1,18 @@
+// ==========================================================================
+// Eses Composition Guides
+// ==========================================================================
+//
+// Description:
+// A non-destructive visualization tool for ComfyUI. It overlays various
+// compositional guides onto a preview image without altering the output.
+//
+// Version: 1.0.2
+//
+// License: See LICENSE.txt
+//
+// ==========================================================================
+
+
 import { app } from "/scripts/app.js";
 import { api } from "/scripts/api.js";
 

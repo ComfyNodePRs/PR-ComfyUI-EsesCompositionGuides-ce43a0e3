@@ -4,8 +4,9 @@
 
 
 > [!CAUTION]
-> Before dowloading and using the contents of this repository, please read the LICENSE.txt and the disclaimer.
-> If you do not respect my efforts, then these tool may not be available in the future (I will report misuse) - Thank you!
+> Before downloading and using the contents of this repository, please review the LICENSE.txt and the disclaimer.
+> I kindly ask that you respect the licensing terms and the effort put into these tools to ensure their 
+> continued availability for everyone. Thank you!
 
 
 ## Description
@@ -68,6 +69,7 @@ ComfyUI-EsesCompositionGuides/
 ├── composition_guides.py       # The Python file containing the node logic.
 ├── js/                         # Folder for JavaScript files.
 │   └── composition_guides.js   # Frontend logic for the interactive node preview.
+├── LICENSE.txt                 # You should read this before using this node.
 └── README.md                   # This file.
 ```
 
@@ -114,9 +116,11 @@ Eses Nodes/Visualization
 
 ## Update History
 
-**2025.6.28** version 1.0.1 fixed node collapsing related issue
+**2025.7.10 version 1.0.2** minor updates to documentation
 
-**2025.6.23** version 1.0.0 released
+**2025.6.28 version 1.0.1** fixed node collapsing related issue
+
+**2025.6.23 version 1.0.0** released
 
 
 
